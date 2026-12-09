@@ -1,20 +1,20 @@
 {
-  "name": "mkdocs_gen_files",
-  "package": "mkdocs-gen-files",
-  "version": "1.0.0",
-  "title": "مكتبة mkdocs_gen_files — مكتبة mkdocs_gen_files للغة APL للغة APL",
-  "description": "مكتبة mkdocs_gen_files للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_gen_files.",
-  "entry": "mkdocs_gen_files_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mkdocs-gen-files"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mkdocs_gen_files"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_gen_files"
+ "name": "mkdocs_gen_files",
+ "package": "mkdocs-gen-files",
+ "version": "1.0.0",
+ "title": "مكتبة mkdocs_gen_files للغة APL",
+ "description": "مكتبة mkdocs_gen_files للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_gen_files.",
+ "entry": "mkdocs_gen_files_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mkdocs-gen-files"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mkdocs_gen_files"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_gen_files"
 }
